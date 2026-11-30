@@ -8,6 +8,10 @@ The project is distributed as source code, including an example API and syntheti
 
 [Documentation](https://ce-rise-software.codeberg.page/web-dynamic-frontend/) · [Interface workflows](docs/interface.md) · [Source setup](docs/setup.md) · [Connecting services](docs/integration.md)
 
+![Example product catalogue with search, filters, and assessment status indicators](docs/images/screenshots/1-product-catalog.png)
+
+*Demonstration product catalogue with synthetic passport records.*
+
 ## Interface features
 
 - Browse and filter a product catalogue, create product records, and edit their basic information.
