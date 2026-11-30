@@ -1,0 +1,53 @@
+{
+  "id": "compliance",
+  "label": "Compliance",
+  "version": "1.0.0",
+  "codeberg": "https://codeberg.org/CE-RISE-models/compliance-and-standards",
+  "groups": [
+    {
+      "id": "entity_commitments",
+      "label": "Entity Commitments",
+      "type": "array",
+      "item_fields": [
+        { "id": "commitment_identifier", "label": "Commitment ID", "type": "string" },
+        { "id": "commitment_statement", "label": "Commitment Statement", "type": "text" },
+        { "id": "commitment_description", "label": "Description", "type": "text" }
+      ]
+    },
+    {
+      "id": "documentary_evidence",
+      "label": "Documentary Evidence",
+      "type": "array",
+      "item_fields": [
+        { "id": "document_type", "label": "Document Type (DoC / Certificate / CE Marking)", "type": "string" },
+        { "id": "document_id", "label": "Document ID", "type": "string" },
+        { "id": "issuing_body", "label": "Issuing Body", "type": "string" },
+        { "id": "issue_date", "label": "Issue Date", "type": "date" },
+        { "id": "expiry_date", "label": "Expiry Date", "type": "date" },
+        { "id": "document_url", "label": "Document URL", "type": "url" }
+      ]
+    },
+    {
+      "id": "regulatory_information",
+      "label": "Regulatory Information Sheet",
+      "fields": [
+        { "id": "applicable_regulation", "label": "Applicable Regulation", "type": "string" },
+        { "id": "market_jurisdiction", "label": "Market Jurisdiction", "type": "string" },
+        { "id": "eu_responsible_person", "label": "EU Responsible Person", "type": "string" },
+        { "id": "emc_statement", "label": "EMC Statement", "type": "text" },
+        { "id": "safety_warnings", "label": "Safety Warnings", "type": "text" },
+        { "id": "legally_required_instructions", "label": "Legally Required Safe-Use Instructions", "type": "text" }
+      ]
+    },
+    {
+      "id": "applicable_standards",
+      "label": "Applicable Standards",
+      "type": "array",
+      "item_fields": [
+        { "id": "standard_id", "label": "Standard / Regulation ID", "type": "string" },
+        { "id": "standard_version", "label": "Version / Date", "type": "string" },
+        { "id": "status", "label": "Compliance Status", "type": "string" }
+      ]
+    }
+  ]
+}

@@ -14,6 +14,11 @@
       "orcid": "0009-0001-1712-7660"
     },
     {
+      "name": "Barilli, Francesco",
+      "affiliation": "Empa",
+      "orcid": "0009-0008-1189-0260"
+    },
+    {
       "name": "Boero, Riccardo",
       "affiliation": "NILU",
       "orcid": "0000-0002-7468-9096"
@@ -25,7 +30,7 @@
     "Open Science",
     "Digital Product Passport"
   ],
-  "notes": "v0.0.1 - Initial repository setup (unreleased).",
+  "notes": "v0.0.1 - Initial release.",
   "communities": [
     { "identifier": "ce-rise" },
     { "identifier": "impact" }

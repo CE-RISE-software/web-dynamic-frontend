@@ -1,6 +1,6 @@
 [book]
 title = "CE-RISE Dynamic Web Frontend"
-authors = ["Christoffer Stoll", "Miguel Las Heras Hern\u00e1ndez", "Riccardo Boero"]
+authors = ["Christoffer Stoll", "Miguel Las Heras Hern\u00e1ndez", "Francesco Barilli", "Riccardo Boero"]
 language = "en"
 src = "."
 

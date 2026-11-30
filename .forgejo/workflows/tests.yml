@@ -1,0 +1,43 @@
+name: Source checks
+
+on:
+    push:
+    pull_request:
+    workflow_dispatch:
+
+permissions:
+    contents: read
+
+jobs:
+    source-checks:
+        runs-on: codeberg-small
+        timeout-minutes: 10
+
+        steps:
+            - name: Checkout
+              uses: https://github.com/actions/checkout@v4
+              with:
+                  persist-credentials: false
+
+            - name: Set up Node.js
+              uses: https://github.com/actions/setup-node@v4
+              with:
+                  node-version: "22"
+
+            - name: Check dashboard charts
+              run: node client/src/views/products/tabs/widgets/selfcheck.js
+
+            - name: Check environmental dataset editing and exchange
+              run: node client/src/views/products/tabs/see/selfcheck.js
+
+            - name: Install API dependencies
+              run: npm --prefix api ci --no-audit --no-fund
+
+            - name: Install seeder dependencies
+              run: npm --prefix db-seed ci --no-audit --no-fund
+
+            - name: Seed the disposable example database
+              run: npm --prefix db-seed run seed
+
+            - name: Check product operations and CSV validation
+              run: node api/src/lib/selfcheck.js

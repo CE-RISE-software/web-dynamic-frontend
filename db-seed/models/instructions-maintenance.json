@@ -1,0 +1,59 @@
+{
+  "id": "instructions-maintenance",
+  "label": "Instructions, Maintenance & Lifecycle",
+  "version": "1.0.0",
+  "codeberg": "https://codeberg.org/CE-RISE-models/usage-and-maintenance",
+  "groups": [
+    {
+      "id": "use_instructions",
+      "label": "Use Instructions",
+      "fields": [
+        { "id": "operating_manual_url", "label": "Operating Manual URL", "type": "url" },
+        { "id": "quick_start_guide", "label": "Quick Start Guide URL", "type": "url" },
+        { "id": "safety_precautions", "label": "Safety Precautions", "type": "text" },
+        { "id": "optimal_operating_parameters", "label": "Optimal Operating Parameters", "type": "text" },
+        { "id": "prohibited_uses", "label": "Prohibited Uses", "type": "text" },
+        { "id": "training_requirements", "label": "Training Requirements", "type": "text" },
+        { "id": "troubleshooting_guide", "label": "Troubleshooting Guide URL", "type": "url" }
+      ]
+    },
+    {
+      "id": "maintenance_instructions",
+      "label": "Maintenance Instructions",
+      "fields": [
+        { "id": "maintenance_manual_url", "label": "Maintenance Manual URL", "type": "url" },
+        { "id": "routine_maintenance_procedures", "label": "Routine Maintenance Procedures", "type": "text" },
+        { "id": "cleaning_instructions", "label": "Cleaning Instructions", "type": "text" },
+        { "id": "lubrication_requirements", "label": "Lubrication Requirements", "type": "text" },
+        { "id": "calibration_procedures", "label": "Calibration Procedures", "type": "text" },
+        { "id": "storage_instructions", "label": "Storage Instructions", "type": "text" },
+        { "id": "decommissioning_procedures", "label": "Decommissioning Procedures", "type": "text" },
+        { "id": "special_tools_required", "label": "Special Tools Required", "type": "text" }
+      ]
+    },
+    {
+      "id": "usage_metrics",
+      "label": "Usage Metrics",
+      "fields": [
+        { "id": "total_operating_hours", "label": "Total Operating Hours", "type": "number" },
+        { "id": "power_on_cycles", "label": "Power-On Cycles", "type": "number" },
+        { "id": "energy_consumption", "label": "Energy Consumption (kWh)", "type": "number" },
+        { "id": "distance_traveled", "label": "Distance Traveled", "type": "string" },
+        { "id": "load_cycles", "label": "Load Cycles", "type": "number" },
+        { "id": "average_daily_usage", "label": "Average Daily Usage", "type": "string" }
+      ]
+    },
+    {
+      "id": "maintenance_records",
+      "label": "Maintenance Records",
+      "type": "array",
+      "item_fields": [
+        { "id": "date", "label": "Date", "type": "date" },
+        { "id": "action_type", "label": "Action Type", "type": "string" },
+        { "id": "description", "label": "Description", "type": "text" },
+        { "id": "performed_by", "label": "Performed By", "type": "string" },
+        { "id": "next_scheduled", "label": "Next Scheduled", "type": "date" }
+      ]
+    }
+  ]
+}

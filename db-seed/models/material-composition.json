@@ -1,0 +1,37 @@
+{
+  "id": "material-composition",
+  "label": "Material & Composition",
+  "version": "1.0.0",
+  "codeberg": "https://codeberg.org/CE-RISE-models/material-profile",
+  "groups": [
+    {
+      "id": "material_identification",
+      "label": "Material Identification",
+      "type": "array",
+      "item_fields": [
+        { "id": "material", "label": "Material", "type": "string" },
+        { "id": "percentage", "label": "Percentage", "type": "string" },
+        { "id": "country_code", "label": "Country of Origin", "type": "string" }
+      ]
+    },
+    {
+      "id": "hazardous_substances",
+      "label": "Hazardous Substances",
+      "type": "array",
+      "item_fields": [
+        { "id": "substance_name", "label": "Substance Name", "type": "string" },
+        { "id": "cas_number", "label": "CAS Number", "type": "string" },
+        { "id": "concentration", "label": "Concentration", "type": "string" }
+      ]
+    },
+    {
+      "id": "material_origin",
+      "label": "Material Origin",
+      "fields": [
+        { "id": "recycled_content_percentage", "label": "Recycled Content %", "type": "number" },
+        { "id": "renewable_content_percentage", "label": "Renewable Content %", "type": "number" },
+        { "id": "critical_raw_materials", "label": "Critical Raw Materials (CRM)", "type": "string" }
+      ]
+    }
+  ]
+}

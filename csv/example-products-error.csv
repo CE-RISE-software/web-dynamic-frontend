@@ -1,0 +1,7 @@
+product_id,sn,name,product_group,manufacturer_name,manufacturing_date,gtin14,material_identification
+"ERR-001","CE-2026-NOPQ-RSTU","Bad date","Laptop","KeyMaster Inc","2d025-02-10","",""
+"ERR-002","NOT-A-SERIAL","Bad serial number","Laptop","KeyMaster Inc","2026-02-10","",""
+"ERR-003","CE-2026-VWXY-ZABC","Unknown product group","Electronics","ErgoTech","2026-02-10","",""
+"ERR-004","CE-2026-DEFG-HIJK","Malformed materials","Printer","ErgoTech","2026-02-10","","not-json"
+"ERR-005","CE-2026-LMNO-PQRS","Bad GTIN","Printer","ErgoTech","2026-02-10","123",""
+"ERR-001","CE-2026-TUVW-XYZA","Duplicate id","Laptop","ErgoTech","2026-02-10","",""

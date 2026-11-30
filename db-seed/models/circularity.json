@@ -1,0 +1,49 @@
+{
+  "id": "circularity",
+  "label": "Circularity & End-of-Life",
+  "version": "1.0.0",
+  "codeberg": "https://codeberg.org/CE-RISE-models/circularity-and-eol",
+  "groups": [
+    {
+      "id": "design_for_circularity",
+      "label": "Design for Circularity",
+      "fields": [
+        { "id": "recyclability_score", "label": "Recyclability Score (%)", "type": "number" },
+        { "id": "repairability_index", "label": "Repairability Index (1–10)", "type": "number" },
+        { "id": "disassembly_instructions_available", "label": "Disassembly Instructions Available", "type": "boolean" },
+        { "id": "number_of_components", "label": "Number of Components", "type": "number" },
+        { "id": "reused_components_percentage", "label": "Reused Components %", "type": "number" },
+        { "id": "design_lifetime_years", "label": "Design Lifetime (years)", "type": "number" }
+      ]
+    },
+    {
+      "id": "end_of_life_pathways",
+      "label": "End-of-Life Pathways",
+      "fields": [
+        { "id": "preferred_eol_pathway", "label": "Preferred EoL Pathway", "type": "string" },
+        { "id": "recycling_instructions", "label": "Recycling Instructions", "type": "text" },
+        { "id": "take_back_program", "label": "Take-Back Program", "type": "string" },
+        { "id": "waste_classification", "label": "Waste Classification (EWC code)", "type": "string" }
+      ]
+    },
+    {
+      "id": "eol_treatment_options",
+      "label": "EoL Treatment Options",
+      "type": "array",
+      "item_fields": [
+        { "id": "treatment_type", "label": "Treatment Type", "type": "string" },
+        { "id": "recovery_rate", "label": "Recovery Rate (%)", "type": "number" },
+        { "id": "facility_type", "label": "Facility Type", "type": "string" }
+      ]
+    },
+    {
+      "id": "crm_recovery",
+      "label": "Critical Raw Material Recovery",
+      "fields": [
+        { "id": "crm_identified", "label": "CRM Identified", "type": "string" },
+        { "id": "crm_recovery_rate", "label": "CRM Recovery Rate (%)", "type": "number" },
+        { "id": "crm_recovery_technology", "label": "Recovery Technology", "type": "string" }
+      ]
+    }
+  ]
+}

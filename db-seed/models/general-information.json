@@ -1,0 +1,53 @@
+{
+  "id": "general-information",
+  "label": "General Information",
+  "version": "1.0.0",
+  "codeberg": "https://codeberg.org/CE-RISE-models/product-profile",
+  "groups": [
+    {
+      "id": "general_product_information",
+      "label": "General Product Information",
+      "fields": [
+        { "id": "lot_batch_number", "label": "Lot/Batch Number", "type": "string" },
+        { "id": "gtin14", "label": "GTIN-14", "type": "string" },
+        { "id": "serial_number", "label": "Serial Number", "type": "string" },
+        { "id": "product_type", "label": "Product Type", "type": "string" },
+        { "id": "unique_product_identifier", "label": "Unique Product Identifier", "type": "string" }
+      ]
+    },
+    {
+      "id": "manufacturers_information",
+      "label": "Manufacturers Information",
+      "fields": [
+        { "id": "name", "label": "Manufacturer Name", "type": "string" },
+        { "id": "manufacturing_date", "label": "Manufacturing Date", "type": "date" },
+        { "id": "postal_address", "label": "Postal Address", "type": "string" },
+        { "id": "registered_trade_name", "label": "Registered Trade Name", "type": "string" },
+        { "id": "website", "label": "Website", "type": "url" },
+        { "id": "unique_facility_identifier", "label": "Unique Facility Identifier (GLN/OSID)", "type": "string" },
+        { "id": "unique_operator_identifier", "label": "Unique Operator Identifier", "type": "string" }
+      ]
+    },
+    {
+      "id": "importer_information",
+      "label": "Importer Information",
+      "fields": [
+        { "id": "eori_number", "label": "EORI Number", "type": "string" },
+        { "id": "importer_jurisdiction", "label": "Importer Jurisdiction (EU country code)", "type": "string" },
+        { "id": "tariff_classification", "label": "Tariff Classification (HS Code)", "type": "string" },
+        { "id": "aeo_status", "label": "AEO Status", "type": "string" }
+      ]
+    },
+    {
+      "id": "product_specification",
+      "label": "Product Specification",
+      "fields": [
+        { "id": "weight", "label": "Weight", "type": "string" },
+        { "id": "dimensions", "label": "Dimensions", "type": "string" },
+        { "id": "volume", "label": "Volume", "type": "string" },
+        { "id": "product_category", "label": "Product Category", "type": "string" },
+        { "id": "safety_classification", "label": "Safety Classification", "type": "string" }
+      ]
+    }
+  ]
+}

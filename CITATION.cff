@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: 'v0.0.1 - Initial repository setup (unreleased).'
+message: 'v0.0.1 - Initial release.'
 title: CE-RISE Dynamic Web Frontend
 type: software
 authors:
@@ -12,6 +12,11 @@ authors:
     email: mher@nilu.no
     orcid: 'https://orcid.org/0009-0001-1712-7660'
     affiliation: NILU
+  - given-names: Francesco
+    family-names: Barilli
+    email: francesco.barilli@empa.ch
+    orcid: 'https://orcid.org/0009-0008-1189-0260'
+    affiliation: Empa
   - given-names: Riccardo
     family-names: Boero
     email: ribo@nilu.no

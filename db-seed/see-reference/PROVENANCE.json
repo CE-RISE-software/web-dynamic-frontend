@@ -1,0 +1,35 @@
+{
+  "source": "https://github.com/Giterborista/PEFDPP_Dataset_builder/tree/HEAD/data",
+  "retrieved": "2026-08-14",
+  "files": [
+    {
+      "file": "bonsai-catalogue-index.json",
+      "bytes": 8015696,
+      "generatedAt": "2026-07-27T12:25:52.960454+00:00"
+    },
+    {
+      "file": "elementary-flows-index.json",
+      "bytes": 21749369,
+      "generatedAt": "2026-07-24T07:16:26.569485+00:00"
+    },
+    {
+      "file": "ontology-options.json",
+      "bytes": 28157,
+      "generatedAt": "2026-07-24T07:16:12.152267+00:00"
+    },
+    {
+      "file": "study-options.json",
+      "bytes": 4028,
+      "generatedAt": null
+    },
+    {
+      "file": "climate-characterisation-index.json",
+      "bytes": 3750884,
+      "generatedAt": "2026-10-29T08:22:28.409474+00:00",
+      "retrieved": "2026-11-10",
+      "upstreamCommit": "b992f1f658c274c16ab957ddb8b8bdaac919f9c4",
+      "method": "EF 3.1 Climate change, IPCC 2021, GWP100 (6209b35f-9447-40b5-b68c-a1099e3674a0)",
+      "source": "EF-LCIAMethod_CF(EF-v3.1).xlsx, SHA-256 2193d95b94a7740ef7dfa7595c54fcb17a37c1e40be3173c26045af330facd96"
+    }
+  ]
+}

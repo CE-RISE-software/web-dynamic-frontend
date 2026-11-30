@@ -5,5 +5,4 @@ All notable changes to the CE-RISE Dynamic Web Frontend project will be document
 ## [0.0.1] - unreleased
 
 ### Added
-- Project documentation, citation, and archival metadata.
-- Codeberg Pages documentation publication and GitHub mirror release archival workflows.
+- Initial release of the user interface, following testing and demonstration within the CE-RISE project.

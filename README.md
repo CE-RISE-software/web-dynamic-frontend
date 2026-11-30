@@ -2,18 +2,42 @@
 
 An example dynamic web frontend supporting CE-RISE Digital Product Passport use cases, aligned with the [CE-RISE solution](https://solution.ce-rise.eu/).
 
-Direct integration with HEX Core is a possible extension for use as a Digital Passport testing environment.
+The interface brings together product browsing, configurable passport views, RE criteria questionnaires, and environmental dataset editing. It provides a reusable starting point for exploring user experience and adapting passport workflows to different applications.
 
-This repository currently contains documentation and publication metadata. The frontend application has not yet been transferred.
+The project is distributed as source code, including an example API and synthetic-data setup. Connecting it to live CE-RISE services, including in a testing environment, requires adapting its interfaces, data representations, and authentication. It is not already integrated with HEX Core or the released calculation services.
 
----
+[Documentation](https://ce-rise-software.codeberg.page/web-dynamic-frontend/) · [Interface workflows](docs/interface.md) · [Source setup](docs/setup.md) · [Connecting services](docs/integration.md)
+
+## Interface features
+
+- Browse and filter a product catalogue, create product records, and edit their basic information.
+- Arrange passport sections, select fields, and build charts and dashboard views.
+- Complete RE criteria questionnaires, save drafts, and display example scores.
+- Prepare environmental datasets through activity, flow, goal, and scope forms, with supplier connections and Turtle/JSON-LD exchange.
+
+The PEF-related and RE-related functions are example implementations of the contributing assessment work, not direct calls to the released CE-RISE calculators. Their calculations and data contracts need verification when adapting the interface to a connected application.
+
+## Using the example
+
+Evaluation requires Node.js, the supplied example API and database seeder, and a user-configured Keycloak instance. The repository does not include NILU's authentication or deployment settings. See [Source setup](docs/setup.md) for configuration and commands.
+
+The companion API does not verify bearer-token signatures. Browser login alone therefore does not protect the API. Keep evaluation in an isolated environment and implement API authentication and authorization before a shared deployment.
 
 ## What this repository contains
 
-- Documentation in `docs`, built with [mdBook](https://rust-lang.github.io/mdBook/) and published to [Codeberg Pages](https://ce-rise-software.codeberg.page/web-dynamic-frontend/).
-- Citation and archival metadata in `CITATION.cff` and `.zenodo.json`.
-- A Codeberg workflow in `.forgejo/workflows` that publishes documentation on pushes to `main`.
-- A GitHub mirror workflow in `.github/workflows` that creates releases from version tags for Zenodo archival.
+| Path | Contents |
+| --- | --- |
+| `client/` | Vue interface, dashboard widgets, questionnaires, and environmental dataset editor |
+| `api/` | Example HTTP API and SQLite access |
+| `db-seed/` | Synthetic product generation, UI field definitions, and assessment reference data |
+| `csv/` | Example product imports and validation examples |
+| `docs/` | Interface, setup, architecture, and integration documentation |
+
+## Contributors and assessment work
+
+Developed by Christoffer Stoll and Miguel Las Heras Hernández (NILU), Francesco Barilli (Empa), and Riccardo Boero (NILU). The environmental editor incorporates code developed by Francesco Barilli.
+
+The interface builds on the wider CE-RISE PEF/SEE work and the [RE Indicators Specification](https://codeberg.org/CE-RISE-models/re-indicators-specification). See [Sources and contributors](docs/sources.md) for the conceptual, methodological, and software credits, separately from the frontend authorship.
 
 ## License
 
@@ -41,4 +65,4 @@ Attribution: CE-RISE project (Grant Agreement No. 101092281) and the individual 
   <img src="https://nilu.no/wp-content/uploads/2023/12/nilu-logo-seagreen-rgb-300px.png" alt="NILU logo" height="20"/>
 </a>
 
-Developed by NILU within the CE-RISE project: [Christoffer Stoll](mailto:cst@nilu.no), [Miguel Las Heras Hernández](mailto:mher@nilu.no), and [Riccardo Boero](mailto:ribo@nilu.no).
+Developed within the CE-RISE project by [Christoffer Stoll](mailto:cst@nilu.no) (NILU), [Miguel Las Heras Hernández](mailto:mher@nilu.no) (NILU), [Francesco Barilli](mailto:francesco.barilli@empa.ch) (Empa), and [Riccardo Boero](mailto:ribo@nilu.no) (NILU).
