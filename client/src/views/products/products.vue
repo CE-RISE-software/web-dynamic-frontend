@@ -11,9 +11,12 @@ import Product from "./product.vue";
 
 import IconQRScan from "~icons/material-symbols/qr-code";
 import IconAdd from "~icons/material-symbols/add-circle-outline";
+import IconRefresh from "~icons/material-symbols/refresh";
 
 const { status, get, post } = useFetcher();
 const products = ref([]);
+const catalogueLoading = ref(false);
+const catalogueError = ref(false);
 const cols = ref(columns);
 const selectedProductGroup = ref("");
 const minRepair = ref(0);
@@ -69,7 +72,10 @@ const filteredProducts = computed(() => {
 
   if (searchText.value) {
     const search = searchText.value.toLowerCase();
-    filtered = filtered.filter((product) => product.sn.toLowerCase().includes(search) || product.name.toLowerCase().includes(search) || product.product_group.toLowerCase().includes(search) || product.manufacturer_name.toLowerCase().includes(search) || product.product_id.toLowerCase().includes(search));
+    filtered = filtered.filter((product) =>
+      [product.sn, product.name, product.product_group, product.manufacturer_name, product.product_id]
+        .some((value) => String(value ?? "").toLowerCase().includes(search))
+    );
   }
 
   return filtered;
@@ -80,7 +86,20 @@ onMounted(async () => {
 });
 
 async function loadData() {
-  products.value = await get("/api/products");
+  catalogueLoading.value = true;
+  try {
+    const result = await get("/api/products");
+    if (!Array.isArray(result)) {
+      catalogueError.value = true;
+      return;
+    }
+    products.value = result;
+    catalogueError.value = false;
+  } catch {
+    catalogueError.value = true;
+  } finally {
+    catalogueLoading.value = false;
+  }
 }
 
 function resetFilters() {
@@ -233,8 +252,16 @@ const onCloseProduct = async () => {
         </div>
       </div>
     </div>
-    <div class="flex-1 h-full">
-      <div class="w-full h-full text-xs">
+    <div class="flex-1 min-w-0 h-full flex flex-col" :aria-busy="catalogueLoading">
+      <div v-if="catalogueError" role="alert" class="mb-3 flex items-center justify-between gap-3 border border-danger bg-danger/5 px-3 py-2 text-sm text-danger">
+        <span>Unable to load the catalogue.</span>
+        <button type="button" class="button flex shrink-0 items-center gap-1 text-sm" :disabled="catalogueLoading" @click="loadData">
+          <IconRefresh class="text-base" :class="{ 'animate-spin': catalogueLoading }" />
+          Retry
+        </button>
+      </div>
+      <div v-if="catalogueLoading && !products.length" role="status" class="text-sm text-body">Loading catalogue...</div>
+      <div v-else-if="products.length || !catalogueError" class="w-full flex-1 min-h-0 text-xs">
         <DataTable :data="filteredProducts" :columns="cols" :filter="false" :responsive="false" :enable-cell-text-selection="false" @on-double-click="onProductDoubleClick" />
       </div>
     </div>
