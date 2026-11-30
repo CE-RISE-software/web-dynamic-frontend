@@ -1,17 +1,19 @@
-# CE-RISE Software Projects Template
+# CE-RISE Dynamic Web Frontend
 
-[![DOI](https://zenodo.org/badge/DOI/TOBEOBTAINED.svg)](https://doi.org/TOBEOBTAINED)
+An example dynamic web frontend supporting CE-RISE Digital Product Passport use cases, aligned with the [CE-RISE solution](https://solution.ce-rise.eu/).
 
-A repository to provide a template for a faster setup of open science and open source software projects within the CE-RISE project.
+Direct integration with HEX Core is a possible extension for use as a Digital Passport testing environment.
+
+This repository currently contains documentation and publication metadata. The frontend application has not yet been transferred.
 
 ---
 
 ## What this repository contains
-- Actions in `.forgejo/workflows` for Codeberg runners to
-- Actions in `.github/workflows` for GitHub runners in mirror to tag releases and initiate archiving on Zenodo through the GitHub / Zenodo integration.
-- This README should be expanded as needed. Sections `License`, `Contributing`, and the footer should be retained but updated as needed.
-- Documentation in `docs` using [Book](https://book.deno.land/) and released through Codeberg action on each push at https://ce-rise-software.codeberg.page/template-software/
 
+- Documentation in `docs`, built with [mdBook](https://rust-lang.github.io/mdBook/) and published to [Codeberg Pages](https://ce-rise-software.codeberg.page/web-dynamic-frontend/).
+- Citation and archival metadata in `CITATION.cff` and `.zenodo.json`.
+- A Codeberg workflow in `.forgejo/workflows` that publishes documentation on pushes to `main`.
+- A GitHub mirror workflow in `.github/workflows` that creates releases from version tags for Zenodo archival.
 
 ## License
 
@@ -19,7 +21,7 @@ Licensed under the [European Union Public Licence v1.2 (EUPL-1.2)](LICENSE).
 
 ## Contributing
 
-This repository is maintained on [Codeberg](https://codeberg.org/CE-RISE-software/template-software) — the canonical source of truth. The GitHub repository is a read mirror used for release archival and Zenodo integration. Issues and pull requests should be opened on Codeberg.
+This repository is maintained on [Codeberg](https://codeberg.org/CE-RISE-software/web-dynamic-frontend) — the canonical source of truth. The GitHub repository is a read mirror used for release archival and Zenodo integration. Issues and pull requests should be opened on Codeberg.
 
 ---
 
@@ -39,4 +41,4 @@ Attribution: CE-RISE project (Grant Agreement No. 101092281) and the individual 
   <img src="https://nilu.no/wp-content/uploads/2023/12/nilu-logo-seagreen-rgb-300px.png" alt="NILU logo" height="20"/>
 </a>
 
-Developed by NILU (Riccardo Boero — ribo@nilu.no) within the CE-RISE project.
+Developed by NILU within the CE-RISE project: [Christoffer Stoll](mailto:cst@nilu.no), [Miguel Las Heras Hernández](mailto:mher@nilu.no), and [Riccardo Boero](mailto:ribo@nilu.no).

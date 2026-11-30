@@ -7,8 +7,8 @@ on:
       - 'v*.*.*-*'  # Matches pre-release tags like v1.0.0-beta
 
 env:
-  PROJECT_NAME: CE-RISE Software Template # PLEASE UPDATE THE PROJECT TITLE HERE
-  PRIMARY_REPO_URL: https://codeberg.org/CE-RISE-software/CE-RISE-software # PLEASE UPDATE THE PROJECT MAIN URL HERE
+  PROJECT_NAME: CE-RISE Dynamic Web Frontend
+  PRIMARY_REPO_URL: https://codeberg.org/CE-RISE-software/web-dynamic-frontend
 
 jobs:
   create-release:
@@ -48,19 +48,13 @@ jobs:
 
           ### Overview
 
-          This tag contains a versioned release of the CE-RISE software components.
-          It is intended to keep GitHub releases aligned with Codeberg tags for downstream automation and archival.
+          An example dynamic web frontend supporting CE-RISE Digital Product Passport use cases, aligned with the CE-RISE solution.
 
-          ### Release Assets
-
-          If configured in CI/CD, this release may be accompanied by:
-          - container images (version tag and commit SHA tags),
-          - OpenAPI artifacts,
-          - generated SDK packages.
+          See the [changelog](${PRIMARY_REPO_URL}/src/tag/${{ steps.tag.outputs.TAG_NAME }}/CHANGELOG.md) for the contents of this release.
 
           ### Documentation
 
-          Project documentation and operational guidance are published from the primary repository.
+          [CE-RISE Dynamic Web Frontend documentation](https://ce-rise-software.codeberg.page/web-dynamic-frontend/)
 
           ---
 

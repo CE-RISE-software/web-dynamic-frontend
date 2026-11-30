@@ -1,6 +1,6 @@
 [book]
-title = "CE-RISE Software Template Documentation"
-authors = ["CE-RISE consortium"]
+title = "CE-RISE Dynamic Web Frontend"
+authors = ["Christoffer Stoll", "Miguel Las Heras Hern\u00e1ndez", "Riccardo Boero"]
 language = "en"
 src = "."
 
@@ -8,6 +8,6 @@ src = "."
 build-dir = "book"
 
 [output.html]
-git-repository-url = "https://codeberg.org/CE-RISE-software/template-software"
+git-repository-url = "https://codeberg.org/CE-RISE-software/web-dynamic-frontend"
 sidebar-header-nav = true
 additional-js = ["theme/custom.js"]

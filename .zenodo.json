@@ -1,9 +1,18 @@
 {
-  "title": "Project template for software developed within the CE-RISE Horizon Europe project",
-  "description": "Project template for data models developed within the CE-RISE Horizon Europe project.",
+  "title": "CE-RISE Dynamic Web Frontend",
+  "description": "An example dynamic web frontend supporting CE-RISE Digital Product Passport use cases, aligned with the CE-RISE solution.",
   "license": "EUPL-1.2",
   "upload_type": "software",
   "creators": [
+    {
+      "name": "Stoll, Christoffer",
+      "affiliation": "NILU"
+    },
+    {
+      "name": "Las Heras Hern\u00e1ndez, Miguel",
+      "affiliation": "NILU",
+      "orcid": "0009-0001-1712-7660"
+    },
     {
       "name": "Boero, Riccardo",
       "affiliation": "NILU",
@@ -14,10 +23,9 @@
     "CE-RISE",
     "Open Source",
     "Open Science",
-    "Digital Product Passport",
-    "Digital Material Passport"
+    "Digital Product Passport"
   ],
-  "notes": "v0.0.1 - Initial sketch of project template.",
+  "notes": "v0.0.1 - Initial repository setup (unreleased).",
   "communities": [
     { "identifier": "ce-rise" },
     { "identifier": "impact" }
@@ -27,7 +35,7 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "https://codeberg.org/CE-RISE-software/template-software",
+      "identifier": "https://codeberg.org/CE-RISE-software/web-dynamic-frontend",
       "relation": "isSupplementTo",
       "resource_type": "software"
     }

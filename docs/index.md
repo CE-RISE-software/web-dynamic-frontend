@@ -1,11 +1,12 @@
-# CE-RISE Software Projects Template
+# CE-RISE Dynamic Web Frontend
 
-This site contains a template for a faster setup of open science and open source software projects within the CE-RISE project.
+An example dynamic web frontend supporting CE-RISE Digital Product Passport use cases, aligned with the [CE-RISE solution](https://solution.ce-rise.eu/).
 
----
+Direct integration with HEX Core is a possible extension for use as a Digital Passport testing environment.
 
+This repository currently contains documentation and publication metadata. The frontend application has not yet been transferred.
 
-
+[Source repository](https://codeberg.org/CE-RISE-software/web-dynamic-frontend)
 
 ---
 
@@ -25,4 +26,4 @@ Attribution: CE-RISE project (Grant Agreement No. 101092281) and the individual 
   <img src="https://nilu.no/wp-content/uploads/2023/12/nilu-logo-seagreen-rgb-300px.png" alt="NILU logo" height="20"/>
 </a>
 
-Developed by NILU (Riccardo Boero — ribo@nilu.no) within the CE-RISE project.
+Developed by NILU within the CE-RISE project: [Christoffer Stoll](mailto:cst@nilu.no), [Miguel Las Heras Hernández](mailto:mher@nilu.no), and [Riccardo Boero](mailto:ribo@nilu.no).

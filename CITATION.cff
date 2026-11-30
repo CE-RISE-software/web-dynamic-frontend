@@ -1,25 +1,29 @@
 cff-version: 1.2.0
-title: Project template for software developed within the CE-RISE Horizon Europe project
+message: 'v0.0.1 - Initial repository setup (unreleased).'
+title: CE-RISE Dynamic Web Frontend
 type: software
-doi: xxx_to_be_obtained_xxx
 authors:
+  - given-names: Christoffer
+    family-names: Stoll
+    email: cst@nilu.no
+    affiliation: NILU
+  - given-names: Miguel
+    family-names: "Las Heras Hern\u00e1ndez"
+    email: mher@nilu.no
+    orcid: 'https://orcid.org/0009-0001-1712-7660'
+    affiliation: NILU
   - given-names: Riccardo
     family-names: Boero
     email: ribo@nilu.no
     orcid: 'https://orcid.org/0000-0002-7468-9096'
     affiliation: NILU
-identifiers:
-  - type: doi
-    value: xxx_to_be_obtained_xxx
-    description: This DOI represents all software versions.
-repository-code: 'https://codeberg.org/CE-RISE-software/template-software'
-url: 'https://ce-rise-software.codeberg.page/template-software/'
+repository-code: 'https://codeberg.org/CE-RISE-software/web-dynamic-frontend'
+url: 'https://ce-rise-software.codeberg.page/web-dynamic-frontend/'
 abstract: >-
-  Project template for data models developed within the CE-RISE Horizon Europe project.
+  An example dynamic web frontend supporting CE-RISE Digital Product Passport use cases, aligned with the CE-RISE solution.
 keywords:
   - CE-RISE
   - Open Source
   - Open Science
   - Digital Product Passport
-  - Digital Material Passport
 license: EUPL-1.2
