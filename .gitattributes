@@ -1,2 +1,2 @@
-# Upstream data files — keep byte-identical to the source, no EOL conversion.
+# Preserve bundled reference data without line-ending conversion.
 db-seed/see-reference/*.json -text
