@@ -6,7 +6,7 @@ The interface brings together product browsing, configurable passport views, RE 
 
 The project is distributed as source code, including an example API and synthetic-data setup. Connecting it to live CE-RISE services, including in a testing environment, requires adapting its interfaces, data representations, and authentication. It is not already integrated with HEX Core or the released calculation services.
 
-[Documentation](https://ce-rise-software.codeberg.page/web-dynamic-frontend/) · [Interface workflows](docs/interface.md) · [Source setup](docs/setup.md) · [Connecting services](docs/integration.md)
+[Documentation](https://ce-rise-software.codeberg.page/web-dynamic-frontend/) · [Interface workflows](https://ce-rise-software.codeberg.page/web-dynamic-frontend/interface.html) · [Source setup](https://ce-rise-software.codeberg.page/web-dynamic-frontend/setup.html) · [Connecting services](https://ce-rise-software.codeberg.page/web-dynamic-frontend/integration.html)
 
 ![Example product catalogue with search, filters, and assessment status indicators](docs/images/screenshots/1-product-catalog.png)
 
@@ -23,7 +23,7 @@ The PEF-related and RE-related functions are example implementations of the cont
 
 ## Using the example
 
-Evaluation requires Node.js, the supplied example API and database seeder, and a user-configured Keycloak instance. The repository does not include NILU's authentication or deployment settings. See [Source setup](docs/setup.md) for configuration and commands.
+Evaluation requires Node.js, the supplied example API and database seeder, and a user-configured Keycloak instance. The repository does not include NILU's authentication or deployment settings. See [Source setup](https://ce-rise-software.codeberg.page/web-dynamic-frontend/setup.html) for configuration and commands.
 
 The companion API does not verify bearer-token signatures. Browser login alone therefore does not protect the API. Keep evaluation in an isolated environment and implement API authentication and authorization before a shared deployment.
 
@@ -41,7 +41,7 @@ The companion API does not verify bearer-token signatures. Browser login alone t
 
 Developed by Christoffer Stoll and Miguel Las Heras Hernández (NILU), Francesco Barilli (Empa), and Riccardo Boero (NILU). The environmental editor incorporates code developed by Francesco Barilli.
 
-The interface builds on the wider CE-RISE PEF/SEE work and the [RE Indicators Specification](https://codeberg.org/CE-RISE-models/re-indicators-specification). See [Sources and contributors](docs/sources.md) for the conceptual, methodological, and software credits, separately from the frontend authorship.
+The interface builds on the wider CE-RISE PEF/SEE work and the [RE Indicators Specification](https://codeberg.org/CE-RISE-models/re-indicators-specification). See [Sources and contributors](https://ce-rise-software.codeberg.page/web-dynamic-frontend/sources.html) for the conceptual, methodological, and software credits, separately from the frontend authorship.
 
 ## License
 
