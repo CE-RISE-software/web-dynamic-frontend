@@ -20,6 +20,10 @@ Using the interface with live services requires adapters, validation, and deploy
 - [Connecting services](integration.md): adapting the example to live records, validation, calculation services, and access controls.
 - [Sources and contributors](sources.md): frontend authorship and the PEF/SEE and RE work represented by the interface.
 
+## Citation
+
+Use the [Zenodo concept DOI 10.5281/zenodo.25004154](https://doi.org/10.5281/zenodo.25004154) to cite this software across all versions.
+
 [Source repository](https://codeberg.org/CE-RISE-software/web-dynamic-frontend)
 
 ---

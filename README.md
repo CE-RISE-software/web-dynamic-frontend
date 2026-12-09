@@ -1,5 +1,7 @@
 # CE-RISE Dynamic Web Frontend
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25004154.svg)](https://doi.org/10.5281/zenodo.25004154)
+
 An example dynamic web frontend supporting CE-RISE Digital Product Passport use cases, aligned with the [CE-RISE solution](https://solution.ce-rise.eu/).
 
 The interface brings together product browsing, configurable passport views, RE criteria questionnaires, and environmental dataset editing. It provides a reusable starting point for exploring user experience and adapting passport workflows to different applications.
@@ -42,6 +44,10 @@ The companion API does not verify bearer-token signatures. Browser login alone t
 Developed by Christoffer Stoll and Miguel Las Heras Hernández (NILU), Francesco Barilli (Empa), and Riccardo Boero (NILU). The environmental editor incorporates code developed by Francesco Barilli.
 
 The interface builds on the wider CE-RISE PEF/SEE work and the [RE Indicators Specification](https://codeberg.org/CE-RISE-models/re-indicators-specification). See [Sources and contributors](https://ce-rise-software.codeberg.page/web-dynamic-frontend/sources.html) for the conceptual, methodological, and software credits, separately from the frontend authorship.
+
+## Citation
+
+Use the [Zenodo concept DOI 10.5281/zenodo.25004154](https://doi.org/10.5281/zenodo.25004154) to cite this software across all versions.
 
 ## License
 
