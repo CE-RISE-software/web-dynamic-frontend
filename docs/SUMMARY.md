@@ -7,6 +7,7 @@
 
 - [Architecture](architecture.md)
 - [Source setup](setup.md)
+- [Dashboard customization](customization.md)
 - [Connecting services](integration.md)
 
 # Contributors

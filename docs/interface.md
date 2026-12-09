@@ -30,6 +30,8 @@ Custom charts use the available field definitions and product values. They suppo
 
 View configuration is stored in the browser's local storage. Its JSON import/export transfers the layout, not the product database or a validated CE-RISE passport record. Export the layout to reuse it in another browser or evaluation session.
 
+See [Dashboard customization](customization.md) for step-by-step layout instructions and for adding a new widget in Vue.
+
 ## Complete RE criteria questionnaires
 
 The R-Strategy Indicators tab presents the questionnaires associated with the selected product group. Users can enter answers, save drafts, and complete an assessment. The example API calculates and stores a score from those answers and the loaded weights.
